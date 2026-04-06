@@ -1,0 +1,40 @@
+/* Sidebar Layout (Reused from Admin) */
+.admin-layout { display: flex; height: 100vh; width: 100vw; overflow: hidden; }
+.sidebar { width: 260px; border-radius: 0; border-left: none; border-top: none; border-bottom: none; display: flex; flex-direction: column; padding: 20px 0; }
+.sidebar-header { padding: 0 20px 30px 20px; border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 20px; }
+.sidebar-header h2 { margin: 0; color: #38ef7d; } /* Green for Customer */
+.sidebar-header p { margin: 5px 0 0 0; font-size: 0.85em; color: #ccc; }
+.sidebar-nav { display: flex; flex-direction: column; gap: 10px; padding: 0 15px; flex-grow: 1; }
+.nav-btn { background: transparent; border: 1px solid transparent; color: white; text-align: left; padding: 15px; border-radius: 8px; cursor: pointer; font-size: 1em; transition: all 0.3s ease; }
+.nav-btn:hover { background: rgba(255,255,255,0.1); }
+.nav-btn.active { background: rgba(255, 255, 255, 0.15); border: 1px solid rgba(255,255,255,0.3); box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); color: #38ef7d; font-weight: bold; }
+.sidebar-footer { padding: 20px; }
+.logout-btn { background: rgba(255, 0, 0, 0.3); width: 100%; }
+.logout-btn:hover { background: rgba(255, 0, 0, 0.6); }
+.main-content { flex-grow: 1; padding: 40px; overflow-y: auto; }
+.page-view { max-width: 1000px; }
+.table-wrapper { padding: 0; overflow: hidden; }
+.animate-fade-in { animation: fadeIn 0.4s ease-in-out; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Vehicle Specific */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
+.vehicle-card { text-align: center; }
+.tag { display: inline-block; background: rgba(255,255,255,0.2); padding: 4px 8px; border-radius: 4px; font-size: 0.8em; margin: 10px 0;}
+.price { font-size: 1.2em; font-weight: bold; color: #38ef7d; margin-bottom: 15px;}
+.booking-section { margin-top: 30px; }
+.inline-form { display: flex; gap: 15px; align-items: flex-end; flex-wrap: wrap; }
+.inline-form .form-group { margin-bottom: 0; flex: 1; min-width: 200px; }
+.confirm-btn { flex: 1; min-width: 200px; background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%); }
+.global-msg { margin-bottom: 20px; padding: 15px; border-radius: 8px; font-weight: bold; }
+.success-msg { background: rgba(0, 255, 0, 0.2); border: 1px solid rgba(0, 255, 0, 0.3); color: #e0ffe0; }
+.error-msg { background: rgba(255, 0, 0, 0.2); border: 1px solid rgba(255, 0, 0, 0.3); color: #ffe0e0; }
+
+/* Cancel Button & Badge Overrides */
+.small-btn { padding: 6px 12px; font-size: 0.85em; width: auto;}
+.danger-btn { background: linear-gradient(135deg, #ff416c 0%, #ff4b2b 100%); }
+.danger-btn:hover { box-shadow: 0 5px 15px rgba(255, 65, 108, 0.4); }
+.status-badge.cancelled { background: rgba(255, 0, 0, 0.2); color: #ff9999; }
+
+.form-wrapper { max-width: 500px; }
+.calc-result { margin-top: 30px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.2); text-align: center; }

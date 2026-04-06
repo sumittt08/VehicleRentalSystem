@@ -1,0 +1,10 @@
+# Root .gitignore
+# Ignore Backend build files
+VehicleRentalApi/bin/
+VehicleRentalApi/obj/
+VehicleRentalApi/appsettings.json
+
+# Ignore Frontend build files
+VehicleRentalUI/node_modules/
+VehicleRentalUI/.angular/
+VehicleRentalUI/dist/

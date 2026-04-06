@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|c:\\users\\91955\\desktop\\hcl final 19-3-26\\vehicle rental system\\vehiclerentalapi\\vehiclerentalapi\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|solutionrelative:vehiclerentalapi\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|c:\\users\\91955\\desktop\\hcl final 19-3-26\\vehicle rental system\\vehiclerentalapi\\vehiclerentalapi\\controllers\\vehiclescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|solutionrelative:vehiclerentalapi\\controllers\\vehiclescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|c:\\users\\91955\\desktop\\hcl final 19-3-26\\vehicle rental system\\vehiclerentalapi\\vehiclerentalapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|solutionrelative:vehiclerentalapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|c:\\users\\91955\\desktop\\hcl final 19-3-26\\vehicle rental system\\vehiclerentalapi\\vehiclerentalapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|solutionrelative:vehiclerentalapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|c:\\users\\91955\\desktop\\hcl final 19-3-26\\vehicle rental system\\vehiclerentalapi\\vehiclerentalapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|solutionrelative:vehiclerentalapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|c:\\users\\91955\\desktop\\hcl final 19-3-26\\vehicle rental system\\vehiclerentalapi\\vehiclerentalapi\\dtos\\bookingdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|solutionrelative:vehiclerentalapi\\dtos\\bookingdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|c:\\users\\91955\\desktop\\hcl final 19-3-26\\vehicle rental system\\vehiclerentalapi\\vehiclerentalapi\\dtos\\vehicledtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|solutionrelative:vehiclerentalapi\\dtos\\vehicledtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|c:\\users\\91955\\desktop\\hcl final 19-3-26\\vehicle rental system\\vehiclerentalapi\\vehiclerentalapi\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|solutionrelative:vehiclerentalapi\\dtos\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Migrations\\20260406114140_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:VehicleRentalApi\\Migrations\\20260406114140_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|c:\\users\\91955\\desktop\\hcl final 19-3-26\\vehicle rental system\\vehiclerentalapi\\vehiclerentalapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|solutionrelative:vehiclerentalapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|c:\\users\\91955\\desktop\\hcl final 19-3-26\\vehicle rental system\\vehiclerentalapi\\vehiclerentalapi\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|solutionrelative:vehiclerentalapi\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|c:\\users\\91955\\desktop\\hcl final 19-3-26\\vehicle rental system\\vehiclerentalapi\\vehiclerentalapi\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|solutionrelative:vehiclerentalapi\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|c:\\users\\91955\\desktop\\hcl final 19-3-26\\vehicle rental system\\vehiclerentalapi\\vehiclerentalapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D010E7D-2451-4CCB-9720-7EDC80CF753D}|VehicleRentalApi\\VehicleRentalApi.csproj|solutionrelative:vehiclerentalapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "VehicleRentalApi\\Controllers\\BookingsController.cs",
+              "ToolTip": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "VehicleRentalApi\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAmwJYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T11:50:35.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookingDtos.cs",
+              "DocumentMoniker": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\DTOs\\BookingDtos.cs",
+              "RelativeDocumentMoniker": "VehicleRentalApi\\DTOs\\BookingDtos.cs",
+              "ToolTip": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\DTOs\\BookingDtos.cs",
+              "RelativeToolTip": "VehicleRentalApi\\DTOs\\BookingDtos.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T11:50:09.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VehiclesController.cs",
+              "DocumentMoniker": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Controllers\\VehiclesController.cs",
+              "RelativeDocumentMoniker": "VehicleRentalApi\\Controllers\\VehiclesController.cs",
+              "ToolTip": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Controllers\\VehiclesController.cs",
+              "RelativeToolTip": "VehicleRentalApi\\Controllers\\VehiclesController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAkwE4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T11:47:27.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VehicleDtos.cs",
+              "DocumentMoniker": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\DTOs\\VehicleDtos.cs",
+              "RelativeDocumentMoniker": "VehicleRentalApi\\DTOs\\VehicleDtos.cs",
+              "ToolTip": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\DTOs\\VehicleDtos.cs",
+              "RelativeToolTip": "VehicleRentalApi\\DTOs\\VehicleDtos.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA7wBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T11:47:00.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "VehicleRentalApi\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "VehicleRentalApi\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAowFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T11:43:48.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\DTOs\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "VehicleRentalApi\\DTOs\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\DTOs\\AuthDtos.cs",
+              "RelativeToolTip": "VehicleRentalApi\\DTOs\\AuthDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T11:43:00.687Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260406114140_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Migrations\\20260406114140_InitialCreate.cs",
+              "RelativeDocumentMoniker": "VehicleRentalApi\\Migrations\\20260406114140_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Migrations\\20260406114140_InitialCreate.cs",
+              "RelativeToolTip": "VehicleRentalApi\\Migrations\\20260406114140_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T11:41:41.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\appsettings.json",
+              "RelativeDocumentMoniker": "VehicleRentalApi\\appsettings.json",
+              "ToolTip": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\appsettings.json",
+              "RelativeToolTip": "VehicleRentalApi\\appsettings.json",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-06T11:41:18.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Program.cs",
+              "RelativeDocumentMoniker": "VehicleRentalApi\\Program.cs",
+              "ToolTip": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Program.cs",
+              "RelativeToolTip": "VehicleRentalApi\\Program.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAowFIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T11:40:20.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "VehicleRentalApi\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "VehicleRentalApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAqwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T11:37:03.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "VehicleRentalApi\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Models\\Booking.cs",
+              "RelativeToolTip": "VehicleRentalApi\\Models\\Booking.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA8wBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T11:36:38.971Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Models\\Vehicle.cs",
+              "RelativeDocumentMoniker": "VehicleRentalApi\\Models\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Models\\Vehicle.cs",
+              "RelativeToolTip": "VehicleRentalApi\\Models\\Vehicle.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAowAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T11:36:11.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Models\\User.cs",
+              "RelativeDocumentMoniker": "VehicleRentalApi\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\91955\\Desktop\\HCL Final 19-3-26\\Vehicle Rental system\\VehicleRentalApi\\VehicleRentalApi\\Models\\User.cs",
+              "RelativeToolTip": "VehicleRentalApi\\Models\\User.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAzwAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T11:35:32.25Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

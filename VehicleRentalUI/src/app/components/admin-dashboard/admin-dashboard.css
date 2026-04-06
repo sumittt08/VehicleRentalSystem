@@ -1,0 +1,98 @@
+/* Full Screen Layout */
+.admin-layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+/* Sidebar Styles */
+.sidebar {
+  width: 260px;
+  border-radius: 0; /* Remove border radius for side flush */
+  border-left: none;
+  border-top: none;
+  border-bottom: none;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 0;
+}
+
+.sidebar-header {
+  padding: 0 20px 30px 20px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  margin-bottom: 20px;
+}
+.sidebar-header h2 { margin: 0; color: #00d2ff; }
+.sidebar-header p { margin: 5px 0 0 0; font-size: 0.85em; color: #ccc; }
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0 15px;
+  flex-grow: 1;
+}
+
+.nav-btn {
+  background: transparent;
+  border: 1px solid transparent;
+  color: white;
+  text-align: left;
+  padding: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1em;
+  transition: all 0.3s ease;
+}
+
+.nav-btn:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.nav-btn.active {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255,255,255,0.3);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  color: #00d2ff;
+  font-weight: bold;
+}
+
+.sidebar-footer { padding: 20px; }
+.logout-btn { background: rgba(255, 0, 0, 0.3); width: 100%; }
+.logout-btn:hover { background: rgba(255, 0, 0, 0.6); }
+
+/* Main Content Area */
+.main-content {
+  flex-grow: 1;
+  padding: 40px;
+  overflow-y: auto;
+}
+
+.page-view { max-width: 900px; }
+.form-wrapper { max-width: 500px; }
+.table-wrapper { padding: 0; overflow: hidden; } /* Overrides global padding for edge-to-edge table */
+
+/* Analytics Stats Row */
+.stats-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+.stat-card {
+  flex: 1;
+  padding: 20px;
+  text-align: center;
+}
+.stat-card h4 { margin: 0 0 10px 0; color: #ccc; text-transform: uppercase; font-size: 0.8em; letter-spacing: 1px;}
+.stat-value { margin: 0; font-size: 2.5em; font-weight: bold; color: #38ef7d; }
+
+/* Calculator Result */
+.calc-result { margin-top: 30px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.2); text-align: center; }
+
+/* Simple fade animation for switching tabs */
+.animate-fade-in { animation: fadeIn 0.4s ease-in-out; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+.global-msg { margin-bottom: 20px; max-width: 900px; }
+select option { background: #2c5364; color: white; } /* Fix for dark mode dropdowns */

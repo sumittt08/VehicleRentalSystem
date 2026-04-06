@@ -1,0 +1,125 @@
+<div class="admin-layout">
+  
+  <aside class="sidebar glass-card">
+    <div class="sidebar-header">
+      <h2>Admin Panel</h2>
+      <p>System Management</p>
+    </div>
+
+    <nav class="sidebar-nav">
+      <button class="nav-btn" [class.active]="activeTab === 'bookings'" (click)="switchTab('bookings')">
+        📊 Rental Bookings
+      </button>
+      <button class="nav-btn" [class.active]="activeTab === 'add'" (click)="switchTab('add')">
+        ➕ Add New Vehicle
+      </button>
+      <button class="nav-btn" [class.active]="activeTab === 'vehicles'" (click)="switchTab('vehicles')">
+        🚗 Available Vehicles
+      </button>
+      <button class="nav-btn" [class.active]="activeTab === 'calculator'" (click)="switchTab('calculator')">
+        🧮 Rent Calculator
+      </button>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button class="glass-btn logout-btn" (click)="logout()">Logout</button>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    
+    <div *ngIf="message" class="success-msg global-msg">{{ message }}</div>
+
+    <div *ngIf="activeTab === 'bookings'" class="page-view animate-fade-in">
+      <h2>All Rental Bookings</h2>
+      
+      <div class="stats-row">
+        <div class="stat-card glass-card">
+          <h4>Total Bookings</h4>
+          <p class="stat-value">{{ totalBookings }}</p>
+        </div>
+        <div class="stat-card glass-card">
+          <h4>Total Revenue</h4>
+          <p class="stat-value">₹{{ totalRevenue }}</p>
+        </div>
+      </div>
+
+      <div class="glass-card table-wrapper">
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr><th>Customer</th><th>Vehicle</th><th>Total Cost</th><th>Status</th></tr>
+            </thead>
+            <tbody>
+              <tr *ngFor="let b of bookings">
+                <td>{{ b.customerName }}</td>
+                <td>{{ b.vehicleDetails }}</td>
+                <td>₹{{ b.totalCost }}</td>
+                <td><span class="status-badge">{{ b.status }}</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div *ngIf="activeTab === 'add'" class="page-view animate-fade-in">
+      <h2>Add New Vehicle</h2>
+      <div class="glass-card form-wrapper">
+        <form (ngSubmit)="addVehicle()">
+          <div class="form-group">
+            <label>Type (e.g., SUV, Sedan, Bike)</label>
+            <input type="text" name="type" [(ngModel)]="newVehicle.type" required class="glass-input" />
+          </div>
+          <div class="form-group">
+            <label>Model Name</label>
+            <input type="text" name="model" [(ngModel)]="newVehicle.model" required class="glass-input" />
+          </div>
+          <div class="form-group">
+            <label>Price Per Day (₹)</label>
+            <input type="number" name="price" [(ngModel)]="newVehicle.pricePerDay" required class="glass-input" />
+          </div>
+          <button type="submit" class="glass-btn">Add Vehicle to Fleet</button>
+        </form>
+      </div>
+    </div>
+
+    <div *ngIf="activeTab === 'vehicles'" class="page-view animate-fade-in">
+      <h2>Current Fleet (Available)</h2>
+      <div class="grid">
+        <div class="glass-card vehicle-card" *ngFor="let v of vehicles">
+          <h3>{{ v.model }}</h3>
+          <p class="tag">{{ v.type }}</p>
+          <p class="price">₹{{ v.pricePerDay }} / day</p>
+        </div>
+        <div *ngIf="vehicles.length === 0" class="empty-state">No vehicles available.</div>
+      </div>
+    </div>
+
+    <div *ngIf="activeTab === 'calculator'" class="page-view animate-fade-in">
+      <h2>Rent Estimator Calculator</h2>
+      <div class="glass-card form-wrapper">
+        <p style="margin-bottom: 20px; color: #ccc;">Select a vehicle and input the number of days to estimate the total rental cost.</p>
+        
+        <div class="form-group">
+          <label>Select Vehicle</label>
+          <select class="glass-input" [(ngModel)]="calcVehicleId" (change)="calculateRent()">
+            <option value="0" disabled>-- Choose a vehicle --</option>
+            <option *ngFor="let v of vehicles" [value]="v.id">{{ v.model }} (₹{{v.pricePerDay}}/day)</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Number of Days</label>
+          <input type="number" min="1" class="glass-input" [(ngModel)]="calcDays" (input)="calculateRent()" />
+        </div>
+
+        <div class="calc-result" *ngIf="calcTotal !== null">
+          <h3>Estimated Total Cost:</h3>
+          <h1 class="price">₹{{ calcTotal }}</h1>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>

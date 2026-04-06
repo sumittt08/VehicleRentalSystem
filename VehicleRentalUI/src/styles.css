@@ -1,0 +1,76 @@
+/* --- GLOBAL RESET & BACKGROUND --- */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #ffffff;
+}
+
+/* --- GLOBAL GLASSMORPHISM UTILITIES --- */
+.glass-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  padding: 30px;
+}
+
+.glass-input {
+  width: 100%;
+  padding: 12px;
+  box-sizing: border-box;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  color: white;
+  outline: none;
+  transition: border 0.3s ease;
+}
+
+.glass-input::placeholder { color: rgba(255,255,255,0.5); }
+.glass-input:focus { border-color: rgba(255, 255, 255, 0.6); background: rgba(255, 255, 255, 0.15); }
+
+.glass-btn {
+  padding: 12px 20px;
+  background: linear-gradient(135deg, #00d2ff 0%, #3a7bd5 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.glass-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(58, 123, 213, 0.4);
+}
+
+/* --- DASHBOARD SPECIFIC STYLES --- */
+.dashboard-container { max-width: 1200px; margin: 40px auto; padding: 20px; }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+.small-btn { padding: 8px 16px; background: rgba(255, 0, 0, 0.5); }
+.small-btn:hover { background: rgba(255, 0, 0, 0.8); }
+
+.admin-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 30px; align-items: start; }
+@media (max-width: 768px) { .admin-grid { grid-template-columns: 1fr; } }
+
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 8px; color: rgba(255,255,255,0.9); }
+
+/* Table Styling for Admin Dashboard */
+.table-container { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+th, td { padding: 15px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.1); }
+th { color: #00d2ff; text-transform: uppercase; font-size: 0.85em; letter-spacing: 1px; }
+.status-badge { background: rgba(0, 255, 0, 0.2); color: #e0ffe0; padding: 6px 12px; border-radius: 12px; font-size: 0.8em; }
+
+/* Grid for Vehicles View */
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 25px; }
+.vehicle-card { text-align: center; }
+.tag { display: inline-block; background: rgba(255,255,255,0.2); padding: 4px 10px; border-radius: 4px; font-size: 0.8em; margin: 10px 0; }
+.price { font-size: 1.4em; font-weight: bold; color: #00d2ff; margin-bottom: 20px; }
